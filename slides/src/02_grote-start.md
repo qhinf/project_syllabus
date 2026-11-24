@@ -171,7 +171,7 @@ Dan kunnen wij een beetje meekijken wat er zoal gebeurt, en kun je makkelijk vra
 1. Kennis maken
 2. Teamnaam
 3. Werkafspraken
-4. Trello en GitHub
+4. Trello en Git
 5. Brainstorm
 6. Aan de slag
 7. Afsluiten

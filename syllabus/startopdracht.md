@@ -24,11 +24,11 @@ Maak werkafspraken:
 
 ## 4. Trello en GitHub
 
-Maak je Trello bord en GitHub repository aan.
+Maak je Trello bord en Git repository aan.
 
 De **scrum master** volgt de stappen in {ref}`trello-aanmaken` en deelt de *uitnodigingslink* naar je Trello *Workspace* in jullie Teamskanaal. De **andere teamleden** volgen de stappen in {ref}`trello-deelnemen`.
 
-*Een van de* **developers** maakt een repository en deelt die met de teamgenoten.
+*Een van de* **developers** maakt een repository op [git.qinf.nl](https://git.qinf.nl). Op [login.qinf.nl](https://login.qinf.nl/if/flow/enroll/?next=%2F) kun je met je schoolmail een account aanmaken, als je die nog niet hebt. Je hebt in je mail een uitnodiging gekregen voor de organisatie *{{ git_org }}*. Maak een repository in die organisatie, zodat je teamgenoten en docenten ook direct toegang hebben.
 
 ## 5. Brainstorm
 
@@ -52,7 +52,7 @@ Zet de productvisie en user stories in jouw map in jullie Teamskanaal (kijk bij 
 
 Bepaal welke technologie jullie gaan gebruiken om het product te realiseren. Idealiter heb je aan het einde van de bijeenkomst hier duidelijke afspraken over en weet je ook waar je je eventueel nog in moet verdiepen.
 
-Dus: welke game engine ga je gebruiken voor een game? (Tip: [Godot](https://godotengine.org/) is over het algemeen populair, maar bedenk ook of je wel de tijd wilt nemen om een nieuwe engine te leren. [Arcade](https://api.arcade.academy/en/stable/) is een goede optie in Python.) Ga je een app schrijven in Android Studio, of wordt het App Inventor? Of een iOS app? Welke database ga je gebruiken, en hoe kun je die installeren? Ga je Python gebruiken om je programma in te bouwen, of wordt het deze keer JavaScript of Processing (of nog iets anders)? 
+Dus: welke game engine ga je gebruiken voor een game? (Tip: [Godot](https://godotengine.org/) is over het algemeen populair, maar bedenk ook of je wel de tijd wilt nemen om een nieuwe engine te leren. [Arcade](https://api.arcade.academy/en/stable/) of [pygame-ce](https://pyga.me/) zijn goede opties in Python.) Ga je een app schrijven in Android Studio, of wordt het App Inventor? Of een iOS app? Welke database ga je gebruiken, en hoe kun je die installeren? Ga je Python gebruiken om je programma in te bouwen, of wordt het deze keer JavaScript of Processing (of nog iets anders)? 
 
 Begin vervolgens met het installeren en opzetten van de ontwikkelomgevingen. Vergeet ook niet om de juiste *.gitignore* instellingen in je Git repository toe te voegen, voordat je begint met het aanmaken van de projectbestanden. Zet ook meteen in de *README.md* welke tools je nodig hebt om het project uit te voeren en welke stappen je daarvoor moet nemen.
 
