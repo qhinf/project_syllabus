@@ -131,7 +131,7 @@ Uiteraard zet je dan je camera aan en heb je werkend geluid. Gebruik evt je tele
 
 <!-- .element: style="padding-left: 2em;" -->
 
-- GitHub repository via GitHub Classroom
+- Git repository
 - Productvisie
 
 ***

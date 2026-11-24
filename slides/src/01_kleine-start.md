@@ -93,7 +93,8 @@ Als je niet bij een bijeenkomst kunt zijn, dan ...
 
 1. Meld je je af bij de docent <!-- .element: class="fragment" -->
 2. Meld je je af bij je team <!-- .element: class="fragment" -->
-3. Zorg je dat jouw taken gedaan worden <!-- .element: class="fragment" -->
+3. Meld je je af bij de Q-vakken app <!-- .element: class="fragment" -->
+4. Zorg je dat jouw taken gedaan worden <!-- .element: class="fragment" -->
 
 Notes:
 Als je taken hebt die in die bijeenkomst gedaan moeten worden, dan zorg je dat iemand anders dat overneemt. Anders zorg je dat je die taak op een ander moment uitvoert (maar let erop dat je team daar niet op hoeft te wachten!).

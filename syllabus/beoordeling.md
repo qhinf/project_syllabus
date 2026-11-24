@@ -6,7 +6,7 @@ Gedurende de module beoordelen we de samenwerking en jouw eigen bijdrage aan het
 
 ## Samenwerking en jouw bijdrage
 
-De samenwerking beoordelen we vanaf het begin van de module en *in week 6* ronden we deze beoordeling grotendeels af. We volgen de rubric hieronder en gaan hierbij af op wat je tijdens de lessen hebt laten zien, de samenwerkingsreflecties die je met je team hebt uitgevoerd, concrete zaken zoals commits in GitHub en afgeronde taken op Trello en het commentaar van je teamgenoten. We willen in de beoordeling natuurlijk wel rekening houden met de vooruitgang die je hopelijk maakt, want we zijn hier ten slotte wel om te leren. De eindbeoordeling is dus niet een gemiddelde van wat we over de weken gezien hebben. Hoe we het precies aanpakken volgt nog (suggesties zijn welkom).
+De samenwerking beoordelen we vanaf het begin van de module en *in week 6* ronden we deze beoordeling grotendeels af. We volgen de rubric hieronder en gaan hierbij af op wat je tijdens de lessen hebt laten zien, de samenwerkingsreflecties die je met je team hebt uitgevoerd, concrete zaken zoals commits in Git en afgeronde taken op Trello en het commentaar van je teamgenoten. We willen in de beoordeling natuurlijk wel rekening houden met de vooruitgang die je hopelijk maakt, want we zijn hier ten slotte wel om te leren. De eindbeoordeling is dus niet een gemiddelde van wat we over de weken gezien hebben. Hoe we het precies aanpakken volgt nog (suggesties zijn welkom).
 
 :::{list-table} Rubric Samenwerken
 :header-rows: 1

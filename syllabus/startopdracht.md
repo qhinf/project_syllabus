@@ -22,7 +22,7 @@ Maak werkafspraken:
 
 **Schrijf deze afspraken op** en zet ze in jullie Teamskanaal, zodat de scrum master jullie eraan kan houden.
 
-## 4. Trello en GitHub
+## 4. Trello en Git
 
 Maak je Trello bord en Git repository aan.
 
