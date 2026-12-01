@@ -1,3 +1,13 @@
+## Rank yourself!
+
+<{{ form_rankyourself }}>
+
+{# {{ form_rankyourself }} #}
+
+<!-- .element: class="r-stretch" -->
+
+---
+
 # Weekly Standup 1
 
 <!-- .element: style="font-size: 2.4em" -->
@@ -9,8 +19,9 @@ Project Informatica / Q-Vakken/ Bijeenkomst 3
 ## Vandaag
 
 - Huishoudelijke mededelingen
-<!-- - Uitleg weekly standup -->
+- Uitleg weekly standup
 - Weekly standups
+- Afsluiting en beoordeling
 
 ***
 
@@ -140,12 +151,12 @@ Uiteraard zet je dan je camera aan en heb je werkend geluid. Gebruik evt je tele
 
 <table class="standup_planning">
   <thead>
-    <tr><td></td><td>Pieter</td><td>Niek</td></tr>
+    <tr><td></td><td>Arthur</td><td>Niek</td></tr>
   </thead>
   <tbody>
-    <tr><td>15:00 - 15:30</td><td>Team 6 Bulldozers</td><td>Team 1 Mimi<td></tr>
-    <tr><td>15:30 - 16:00</td><td>Team 2 Olympus</td><td>Team 5 TestTypSnelheid</td></tr>
-    <tr><td>16:00 - 16:30</td><td>Team 3 Cube Engineers</td><td>Team 4 Team Slop</td></tr>
+    <tr><td>15:00 - 15:30</td><td>Team 002 zonder naam</td><td>Clanker.ai</td></tr>
+    <tr><td>15:30 - 16:00</td><td>De Ploeg</td><td>Team Abdi</td></tr>
+    <tr><td>16:00 - 16:30</td><td>Spanagram</td><td>Dishwashers</td></tr>
   </tbody>
   <tfoot>
     <tr><td>16:50</td><td colspan="2">Afsluiting</td></tr>
@@ -156,11 +167,13 @@ Uiteraard zet je dan je camera aan en heb je werkend geluid. Gebruik evt je tele
 
 ## Beoordelingscriteria
 
+[*Beoordeling* in de syllabus](../beoordeling.html)
+
 Kies er drie voor je projectproduct
 
 ---
 
-<!-- .slide: data-background-iframe="https://directpoll.com/r?XDbzPBd3ixYqg8zN1dN9OtvtmpOJeG0IBuhw5dpdBb8fPjO" data-background-interactive="true" -->
+<!-- .slide: data-background-iframe="https://directpoll.com/r?XEYlAeUQy6OwIRlVWRlmvrj5RULxK4yaejiW5-pN-im_G1hfzfM30q3MxA6-h11rK3qCP-EAPAW3CNxagIktpT6lfxhJTdsMex" data-background-interactive="true" -->
 
 ---
 
