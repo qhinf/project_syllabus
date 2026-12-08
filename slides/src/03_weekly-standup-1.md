@@ -12,7 +12,7 @@
 
 <!-- .element: style="font-size: 2.4em" -->
 
-Project Informatica / Q-Vakken/ Bijeenkomst 3
+Project Informatica / Q-vakken/ Bijeenkomst 3
 
 ---
 

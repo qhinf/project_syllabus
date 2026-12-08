@@ -1,6 +1,6 @@
 # Grote start
 
-Project Informatica / Q-Vakken / Bijeenkomst 2
+Project Informatica / Q-vakken / Bijeenkomst 2
 
 ---
 
@@ -55,7 +55,7 @@ Bron: <https://agilescrumgroup.nl/wat-is-een-user-story/>
 
 ### User stories
 
-**Als** leerling bij de Q-Vakken\
+**Als** leerling bij de Q-vakken\
 **wil ik** in de appsite zien welke modules ik nog moet volgen,\
 **zodat** ik mijn examen haal.
 

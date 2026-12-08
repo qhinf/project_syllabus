@@ -2,7 +2,7 @@
 
 <!-- .element: style="font-size: 1.8em" -->
 
-Project Informatica / Q-Vakken / Bijeenkomst 4
+Project Informatica / Q-vakken / Bijeenkomst 4
 
 ---
 

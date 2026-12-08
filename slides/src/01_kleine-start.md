@@ -1,6 +1,6 @@
 # Kleine start
 
-Project Informatica / Q-Vakken / Bijeenkomst 1
+Project Informatica / Q-vakken / Bijeenkomst 1
 
 ---
 
